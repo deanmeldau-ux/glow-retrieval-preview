@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ - Glow Retrieval</title>
+  <meta name="description" content="Answers for Cape Town service providers about exclusive leads, suburb exclusivity, pricing and how Glow Retrieval works.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --gold: #F5B800; --black: #080808; --white: #f0f0f0; --grey: #888; }
+    body { background: var(--black); color: var(--white); font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.7; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 48px; border-bottom: 1px solid #1a1a1a; }
+    .logo-text { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 3px; color: var(--gold); text-decoration: none; }
+    .back-link { font-size: 14px; color: #666; text-decoration: none; }
+    .back-link:hover { color: var(--white); }
+    main { max-width: 760px; margin: 0 auto; padding: 60px 24px 80px; }
+    h1 { font-family: 'Bebas Neue', sans-serif; font-size: 48px; color: var(--white); margin-bottom: 8px; letter-spacing: 1px; }
+    .subtitle { font-size: 16px; color: var(--grey); margin-bottom: 56px; }
+    .section-label { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 3px; color: var(--gold); margin: 48px 0 20px; text-transform: uppercase; }
+    .faq-item { border-bottom: 1px solid #1a1a1a; padding: 0; }
+    .faq-question {
+      width: 100%; text-align: left; background: none; border: none; cursor: pointer;
+      padding: 22px 0; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 600;
+      color: var(--white); display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .faq-question:hover { color: var(--gold); }
+    .faq-icon { font-size: 20px; color: var(--gold); flex-shrink: 0; }
+    .faq-answer { display: none; padding: 0 0 22px; color: #aaaaaa; font-size: 15px; line-height: 1.75; }
+    .faq-answer.open { display: block; }
+    .faq-answer p { margin-bottom: 12px; }
+    .faq-answer p:last-child { margin-bottom: 0; }
+    .faq-answer ul { padding-left: 20px; margin-bottom: 12px; }
+    .faq-answer ul li { margin-bottom: 6px; }
+    .faq-answer strong { color: var(--white); }
+    .faq-answer a { color: var(--gold); }
+    .cta-block { background: #0d0d0d; border: 1px solid #1a3a1a; border-radius: 12px; padding: 32px; margin-top: 56px; text-align: center; }
+    .cta-block p { color: #aaaaaa; margin-bottom: 20px; }
+    .cta-btn {
+      display: inline-block; background: var(--gold); color: #1a1a1a;
+      font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 700;
+      padding: 14px 32px; border-radius: 6px; text-decoration: none; letter-spacing: 0.5px;
+    }
+    footer { text-align: center; padding: 24px; font-size: 13px; color: #444; border-top: 1px solid #141414; }
+    footer a { color: #555; text-decoration: none; }
+    @media (max-width: 640px) { nav { padding: 14px 16px; } main { padding: 40px 16px 60px; } h1 { font-size: 36px; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="logo-text" href="/">GLOW RETRIEVAL</a>
+  <a class="back-link" href="/">Back to site</a>
+</nav>
+
+<main>
+  <h1>Frequently Asked Questions</h1>
+  <p class="subtitle">For Cape Town service providers thinking about exclusive leads.</p>
+
+  <div class="section-label">The Model</div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">What exactly does Glow Retrieval do? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>We are a Cape Town lead generation company. We build and own niche local service websites, rank them on Google with content and SEO, and capture homeowner enquiries on our own forms. We then send each enquiry to one local provider as an exclusive lead.</p>
+      <p>You do not build or run anything. You receive ready enquiries from people who are actively searching, contact them, and keep the full value of any job you win.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">Are the leads really exclusive, or shared like other platforms? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Exclusive. Each enquiry is single routed to one provider only. We do not sell the same lead to several contractors. This is the core difference between us and shared lead platforms like Procompare, Snupit or LocalPros, where one enquiry is sold to up to five or six companies and you end up competing on price the moment you call.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">What does suburb exclusivity mean? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>On the monthly plan you can take a suburb. Every qualified enquiry that comes in from that suburb is routed to you and only you, for as long as you hold it. No rival provider can buy into your suburb while it is yours. It is first come, first served, which is why it is worth claiming your areas early.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">What do I have to hand over to you? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Nothing. We own the website, the traffic, the form and the tracking. You do not give us a customer database, any logins, or your WhatsApp number for us to run. We simply send you the enquiries. Your business, your systems and your customers stay entirely yours.</p>
+    </div>
+  </div>
+
+  <div class="section-label">Leads and Quality</div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">Where do the leads come from? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>From real homeowners searching Google for a service and filling in the enquiry form on one of our niche sites. For damp proofing that site is DryCape. These are not scraped lists or cold contacts. They are people with a current problem (a leaking roof, rising damp, mould) who asked for help today.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">How fast do I get a lead after a homeowner enquires? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Usually within minutes. A new enquiry in your suburb is sent straight to your WhatsApp or email. Speed matters, especially with urgent winter damp and leak jobs, so we route fast and you call while the homeowner is still looking.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">Do you guarantee I will win the job? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>No, and anyone who promises that is not being straight with you. We guarantee the lead is genuine and exclusive to you. Whether you win the work depends on your quote, your response time and your service. What we remove is the part that kills conversion on shared platforms: you are not racing four other quotes.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">What if a lead turns out to be junk (wrong number, out of area)? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>On pay per lead, if an enquiry is clearly not genuine (a fake or unreachable contact, spam, or plainly outside your service area) tell us and we credit it back. We want you buying real work, not noise. See our <a href="/refund.html">Lead Credit Policy</a> for exactly what qualifies.</p>
+    </div>
+  </div>
+
+  <div class="section-label">Pricing and Billing</div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">How much does it cost? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Two ways to pay:</p>
+      <ul>
+        <li><strong>Pay per lead:</strong> exclusive leads typically R150 to R400 each, bought as prepaid credits. You only pay when a real enquiry lands.</li>
+        <li><strong>Suburb exclusive:</strong> a flat monthly fee, typically R1,500 to R3,000 per suburb, and every qualified enquiry from that suburb is yours.</li>
+      </ul>
+      <p>The exact figure depends on the suburb's demand and the typical job value, so we confirm your price in writing before you commit. There are no setup fees and no charge to build or run the site.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">Is there a contract or lock-in? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>No lock-in. The monthly suburb plan can be cancelled any time with no notice period. Prepaid lead credits simply run down as leads arrive, and any unused credit stays on your account. We keep your business by sending good leads, not by trapping you in a term.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">When and how do I pay? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Up front, by EFT or a secure payment link. On pay per lead you top up credits before leads flow. On a suburb retainer you pay monthly in advance. Paying up front keeps it simple for both sides and means we are never chasing invoices.</p>
+    </div>
+  </div>
+
+  <div class="section-label">Getting Started</div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">How do I sign up? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Fill in the short <a href="/onboarding.html">provider application</a> with your trade and the suburbs you cover. We check availability, confirm your pricing, and get you set up to receive leads. The whole thing takes a couple of minutes and no payment is taken until your suburb and price are confirmed.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">Do you vet providers? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Yes. Because homeowners trust the niche site to connect them with a real specialist, we do a basic check before onboarding (how long you have been trading, that you are a genuine operating business, and your service area). We are building a reputation too, so we are selective about who receives the leads.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question" onclick="toggle(this)">Which trades is this available for? <span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Damp proofing and waterproofing is live now through our DryCape site, covering Cape Town. We are rolling the same model out to more Cape Town trades. If you are in a trade we have not launched yet, get in touch and we will tell you where it sits in the queue.</p>
+    </div>
+  </div>
+
+  <div class="cta-block">
+    <p>Want to lock your suburb before a competitor does?</p>
+    <a class="cta-btn" href="/onboarding.html">Become a Provider</a>
+  </div>
+
+</main>
+
+<footer>
+  © 2026 Glow Retrieval &nbsp;|&nbsp;
+  <a href="/terms.html">Terms</a> &nbsp;|&nbsp;
+  <a href="/privacy.html">Privacy</a> &nbsp;|&nbsp;
+  <a href="/refund.html">Lead Credit Policy</a> &nbsp;|&nbsp;
+  <a href="/faq.html">FAQ</a>
+</footer>
+
+<script>
+  function toggle(btn) {
+    const answer = btn.nextElementSibling;
+    const icon = btn.querySelector('.faq-icon');
+    const isOpen = answer.classList.contains('open');
+    answer.classList.toggle('open', !isOpen);
+    icon.textContent = isOpen ? '+' : '-';
+  }
+</script>
+
+</body>
+</html>
