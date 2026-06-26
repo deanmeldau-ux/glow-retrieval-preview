@@ -10,7 +10,9 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root { --gold: #F5B800; --black: #080808; --white: #f0f0f0; --grey: #888; }
-    body { background: var(--black); color: var(--white); font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.7; }
+    html, body { overflow-x: hidden; max-width: 100%; }
+    body { background: var(--black); color: var(--white); font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.7; -webkit-text-size-adjust: 100%; }
+    img { max-width: 100%; height: auto; }
     nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 48px; border-bottom: 1px solid #1a1a1a; }
     .logo-text { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 3px; color: var(--gold); text-decoration: none; }
     .back-link { font-size: 14px; color: #666; text-decoration: none; }
